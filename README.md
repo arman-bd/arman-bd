@@ -24,7 +24,7 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/arman-bd/guppylm"><img src="assets/icons/guppylm.svg" width="40" height="40" align="absmiddle" alt="GuppyLM icon"></a>&nbsp;<a href="https://github.com/arman-bd/guppylm">GuppyLM</a></h3>
-      <p>A ~9M parameter language model that talks like a small fish. Train your own in Colab, or <a href="https://arman-bd.github.io/guppylm/">try it in your browser</a>.</p>
+      <p>A ~9M parameter language model that talks like a small fish. Train your own in one Colab notebook, or <a href="https://arman-bd.github.io/guppylm/">try it in your browser</a>.</p>
       <p>
         <a href="https://github.com/arman-bd/guppylm/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/guppylm?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/Python-57606a?style=flat-square" alt="Language: Python">
