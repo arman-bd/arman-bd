@@ -1,35 +1,31 @@
-# 👋 Hi, I'm Arman Hossain
-I'm a professional web scraper and data extraction specialist turned AI practitioner with years of experience transforming scattered web data into structured, actionable insights. I follow a simple rule: if you can see it, there's a way to extract it; if you can extract it, you can teach a model to reason over it.
+# Hi, I'm Arman 👋
 
-## 🧠 What I work on
+I build tools that make web data reachable, from the TLS handshake up to the browser, and small models that reason over what comes back. Technical Lead at [@SearchApi](https://github.com/SearchApi), based in Berlin.
 
-- 🌐 **Web Scraping & Data Extraction**: Simple HTTP requests to complex browser automation and AI-powered pipelines
+> If you can see it, there's a way to extract it; if you can extract it, you can teach a model to reason over it.
 
-- 🤖 **Browser Automation**: Playwright, Puppeteer, Selenium, making browsers do the heavy lifting
+## Projects
 
-- 🔒 **Anti-Bot Solutions**: API interception, proxy management, and circumvention techniques
+| | |
+|---|---|
+| **[GuppyLM](https://github.com/arman-bd/guppylm)** ![stars](https://img.shields.io/github/stars/arman-bd/guppylm?style=flat&label=★) | A ~9M parameter language model you can train from scratch in one Colab notebook. [Try it in your browser](https://arman-bd.github.io/guppylm/). |
+| **[ChromiumFish](https://github.com/arman-bd/chromiumfish)** ![stars](https://img.shields.io/github/stars/arman-bd/chromiumfish?style=flat&label=★) | A fingerprint-hardened Chromium build with a drop-in Playwright harness for Python and Node. [Docs](https://chromiumfish.com) |
+| **[httpmorph](https://github.com/arman-bd/httpmorph)** ![stars](https://img.shields.io/github/stars/arman-bd/httpmorph?style=flat&label=★) | A `requests`-compatible Python HTTP client with browser-accurate TLS and HTTP/2 fingerprints, built in C on BoringSSL. [Docs](https://httpmorph.readthedocs.io/en/latest/) |
+| **[Chromixer](https://github.com/arman-bd/chromixer)** ![stars](https://img.shields.io/github/stars/arman-bd/chromixer?style=flat&label=★) | A Manifest V3 Chrome extension that adds per-session noise to browser fingerprinting surfaces. |
 
-- 📊 **Data Pipelines**: Product data, pricing monitors, market research, logistics & transport
+## What I work on
 
-- 🧩 **Agentic AI & Small-Scale ML**: Building lightweight autonomous agents and tool-use workflows
+- **Web data extraction:** from plain HTTP to full browser automation and AI-assisted pipelines
+- **Browser and network fingerprinting:** how detection works, and how to build tooling that holds up against it
+- **Small models and agents:** compact models for classification and extraction, and lightweight tool-use workflows
 
-- 🔬 **Applied ML**: Training compact models for classification, entity extraction, and anomaly detection
+**Stack:** Python · TypeScript · C · Playwright · PyTorch · FastAPI · PostgreSQL · GCP / AWS
 
-## 🛠️ Tech I enjoy working with
+## Writing
 
-**Programming Language:** Python, JavaScript, TypeScript, Ruby
+- [ByteTunnels](https://bytetunnels.com)
+- [Medium](https://arman-bd.medium.com)
 
-**Browser Automation:** Playwright, Puppeteer, Selenium, Nodriver, Camoufox, Ulixee/Hero
+## Contact
 
-**ML & AI:** PyTorch, scikit-learn, Hugging Face Transformers, LangChain, OpenAI API's
-
-**Backend Framework:** FastAPI, Express, NestJS, Ruby on Rails
-
-**Frontend Framework:** Vue (TypeScript), React (TypeScript), Next.js
-
-**Database Engine:** PostgreSQL, MySQL, MongoDB, BigQuery, Neo4j, Redis
-
-**Cloud & DevOps:** GCP, AWS, Azure, Docker
-
----
-For more information, please visit: https://arman-bd.github.io
+[arman@bytetunnels.com](mailto:arman@bytetunnels.com) · [LinkedIn](https://www.linkedin.com/in/armanhossain) · [Portfolio](https://arman-bd.github.io)
