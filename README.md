@@ -2,7 +2,7 @@
 
 # Hi, I'm Arman 👋
 
-**I build tools that make web data reachable, from the TLS handshake up to the browser,<br>and small models that reason over what comes back.**
+**I build tools that make web data reachable, from the TLS handshake up to the browser, and small models that reason over what comes back.**
 
 Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berlin, Germany
 
