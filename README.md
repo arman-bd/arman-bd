@@ -27,7 +27,7 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
         <a href="https://github.com/arman-bd/guppylm"><img align="left" src="assets/icons/guppylm.svg" width="64" height="64" alt="GuppyLM icon"></a>
         <b><a href="https://github.com/arman-bd/guppylm">GuppyLM</a></b>
         <br>
-        <a href="https://github.com/arman-bd/guppylm/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/guppylm?style=flat-square&label=stars&color=0969da" alt="GitHub stars"></a>
+        <a href="https://github.com/arman-bd/guppylm/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/guppylm?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/Python-57606a?style=flat-square" alt="Language: Python">
         <br clear="left">
       </p>
@@ -38,7 +38,7 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
         <a href="https://github.com/arman-bd/chromiumfish"><img align="left" src="assets/icons/chromiumfish.svg" width="64" height="64" alt="ChromiumFish icon"></a>
         <b><a href="https://github.com/arman-bd/chromiumfish">ChromiumFish</a></b>
         <br>
-        <a href="https://github.com/arman-bd/chromiumfish/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/chromiumfish?style=flat-square&label=stars&color=0969da" alt="GitHub stars"></a>
+        <a href="https://github.com/arman-bd/chromiumfish/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/chromiumfish?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/Python-57606a?style=flat-square" alt="Language: Python">
         <br clear="left">
       </p>
@@ -54,7 +54,7 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
         <a href="https://github.com/arman-bd/httpmorph"><img align="left" src="assets/icons/httpmorph.svg" width="64" height="64" alt="httpmorph icon"></a>
         <b><a href="https://github.com/arman-bd/httpmorph">httpmorph</a></b>
         <br>
-        <a href="https://github.com/arman-bd/httpmorph/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/httpmorph?style=flat-square&label=stars&color=0969da" alt="GitHub stars"></a>
+        <a href="https://github.com/arman-bd/httpmorph/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/httpmorph?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/Python-57606a?style=flat-square" alt="Language: Python">
         <br clear="left">
       </p>
@@ -65,7 +65,7 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
         <a href="https://github.com/arman-bd/chromixer"><img align="left" src="assets/icons/chromixer.svg" width="64" height="64" alt="Chromixer icon"></a>
         <b><a href="https://github.com/arman-bd/chromixer">Chromixer</a></b>
         <br>
-        <a href="https://github.com/arman-bd/chromixer/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/chromixer?style=flat-square&label=stars&color=0969da" alt="GitHub stars"></a>
+        <a href="https://github.com/arman-bd/chromixer/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/chromixer?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/JavaScript-57606a?style=flat-square" alt="Language: JavaScript">
         <br clear="left">
       </p>
@@ -81,7 +81,7 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
         <a href="https://github.com/arman-bd/auditplatz"><img align="left" src="assets/icons/auditplatz.svg" width="64" height="64" alt="AuditPlatz icon"></a>
         <b><a href="https://github.com/arman-bd/auditplatz">AuditPlatz</a></b>
         <br>
-        <a href="https://github.com/arman-bd/auditplatz/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/auditplatz?style=flat-square&label=stars&color=0969da" alt="GitHub stars"></a>
+        <a href="https://github.com/arman-bd/auditplatz/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/auditplatz?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/TypeScript-57606a?style=flat-square" alt="Language: TypeScript">
         <br clear="left">
       </p>
@@ -92,7 +92,7 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
         <a href="https://github.com/arman-bd/www2any"><img align="left" src="assets/icons/www2any.svg" width="64" height="64" alt="www2any icon"></a>
         <b><a href="https://github.com/arman-bd/www2any">www2any</a></b>
         <br>
-        <a href="https://github.com/arman-bd/www2any/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/www2any?style=flat-square&label=stars&color=0969da" alt="GitHub stars"></a>
+        <a href="https://github.com/arman-bd/www2any/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/www2any?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/HTML-57606a?style=flat-square" alt="Language: HTML">
         <br clear="left">
       </p>
