@@ -23,26 +23,20 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/arman-bd/guppylm"><img src="assets/icons/guppylm.svg" width="40" height="40" align="absmiddle" alt="GuppyLM icon"></a>&nbsp;<a href="https://github.com/arman-bd/guppylm">GuppyLM</a></h3>
+      <p>A ~9M parameter language model that talks like a small fish. Train your own in Colab, or <a href="https://arman-bd.github.io/guppylm/">try it in your browser</a>.</p>
       <p>
-        <a href="https://github.com/arman-bd/guppylm"><img align="left" src="assets/icons/guppylm.svg" width="64" height="64" alt="GuppyLM icon"></a>
-        <b><a href="https://github.com/arman-bd/guppylm">GuppyLM</a></b>
-        <br>
         <a href="https://github.com/arman-bd/guppylm/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/guppylm?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/Python-57606a?style=flat-square" alt="Language: Python">
-        <br clear="left">
       </p>
-      <p>A ~9M parameter language model that talks like a small fish. Train your own in one Colab notebook, or <a href="https://arman-bd.github.io/guppylm/">try it in your browser</a>.</p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/arman-bd/chromiumfish"><img src="assets/icons/chromiumfish.svg" width="40" height="40" align="absmiddle" alt="ChromiumFish icon"></a>&nbsp;<a href="https://github.com/arman-bd/chromiumfish">ChromiumFish</a></h3>
+      <p>A fingerprint-hardened Chromium build with a drop-in Playwright harness for Python and Node. <a href="https://chromiumfish.com">Read the docs</a>.</p>
       <p>
-        <a href="https://github.com/arman-bd/chromiumfish"><img align="left" src="assets/icons/chromiumfish.svg" width="64" height="64" alt="ChromiumFish icon"></a>
-        <b><a href="https://github.com/arman-bd/chromiumfish">ChromiumFish</a></b>
-        <br>
         <a href="https://github.com/arman-bd/chromiumfish/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/chromiumfish?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/Python-57606a?style=flat-square" alt="Language: Python">
-        <br clear="left">
       </p>
-      <p>A fingerprint-hardened Chromium build with a drop-in Playwright harness for Python and Node. <a href="https://chromiumfish.com">Read the docs</a>.</p>
     </td>
   </tr>
 </table>
@@ -50,26 +44,20 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/arman-bd/httpmorph"><img src="assets/icons/httpmorph.svg" width="40" height="40" align="absmiddle" alt="httpmorph icon"></a>&nbsp;<a href="https://github.com/arman-bd/httpmorph">httpmorph</a></h3>
+      <p>A <code>requests</code>-compatible Python HTTP client with browser-accurate TLS and HTTP/2 fingerprints. <a href="https://httpmorph.readthedocs.io/en/latest/">Read the docs</a>.</p>
       <p>
-        <a href="https://github.com/arman-bd/httpmorph"><img align="left" src="assets/icons/httpmorph.svg" width="64" height="64" alt="httpmorph icon"></a>
-        <b><a href="https://github.com/arman-bd/httpmorph">httpmorph</a></b>
-        <br>
         <a href="https://github.com/arman-bd/httpmorph/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/httpmorph?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/Python-57606a?style=flat-square" alt="Language: Python">
-        <br clear="left">
       </p>
-      <p>A <code>requests</code>-compatible Python HTTP client with browser-accurate TLS and HTTP/2 fingerprints. <a href="https://httpmorph.readthedocs.io/en/latest/">Read the docs</a>.</p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/arman-bd/chromixer"><img src="assets/icons/chromixer.svg" width="40" height="40" align="absmiddle" alt="Chromixer icon"></a>&nbsp;<a href="https://github.com/arman-bd/chromixer">Chromixer</a></h3>
+      <p>A Manifest V3 Chrome extension that adds per-session noise to the surfaces websites use for browser fingerprinting.</p>
       <p>
-        <a href="https://github.com/arman-bd/chromixer"><img align="left" src="assets/icons/chromixer.svg" width="64" height="64" alt="Chromixer icon"></a>
-        <b><a href="https://github.com/arman-bd/chromixer">Chromixer</a></b>
-        <br>
         <a href="https://github.com/arman-bd/chromixer/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/chromixer?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/JavaScript-57606a?style=flat-square" alt="Language: JavaScript">
-        <br clear="left">
       </p>
-      <p>A Manifest V3 Chrome extension that adds per-session noise to browser fingerprinting surfaces, with a per-site whitelist.</p>
     </td>
   </tr>
 </table>
@@ -77,26 +65,20 @@ Technical Lead at [@SearchApi](https://github.com/SearchApi) &nbsp;·&nbsp; Berl
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/arman-bd/auditplatz"><img src="assets/icons/auditplatz.svg" width="40" height="40" align="absmiddle" alt="AuditPlatz icon"></a>&nbsp;<a href="https://github.com/arman-bd/auditplatz">AuditPlatz</a></h3>
+      <p>A forensic auditing platform that uses AI agents to produce full audit reports. Built at the AI Mini Hackathon Berlin.</p>
       <p>
-        <a href="https://github.com/arman-bd/auditplatz"><img align="left" src="assets/icons/auditplatz.svg" width="64" height="64" alt="AuditPlatz icon"></a>
-        <b><a href="https://github.com/arman-bd/auditplatz">AuditPlatz</a></b>
-        <br>
         <a href="https://github.com/arman-bd/auditplatz/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/auditplatz?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/TypeScript-57606a?style=flat-square" alt="Language: TypeScript">
-        <br clear="left">
       </p>
-      <p>A forensic auditing platform that uses AI agents to produce full audit reports. Built at the AI Mini Hackathon Berlin.</p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/arman-bd/www2any"><img src="assets/icons/www2any.svg" width="40" height="40" align="absmiddle" alt="www2any icon"></a>&nbsp;<a href="https://github.com/arman-bd/www2any">www2any</a></h3>
+      <p>A web app that scrapes a page, extracts the main content and uses an LLM to convert it into the format you ask for.</p>
       <p>
-        <a href="https://github.com/arman-bd/www2any"><img align="left" src="assets/icons/www2any.svg" width="64" height="64" alt="www2any icon"></a>
-        <b><a href="https://github.com/arman-bd/www2any">www2any</a></b>
-        <br>
         <a href="https://github.com/arman-bd/www2any/stargazers"><img src="https://img.shields.io/github/stars/arman-bd/www2any?style=flat-square&label=%E2%98%85&color=0969da" alt="GitHub stars"></a>
         <img src="https://img.shields.io/badge/HTML-57606a?style=flat-square" alt="Language: HTML">
-        <br clear="left">
       </p>
-      <p>A web app that scrapes a page, extracts the main content and uses an LLM to convert it into the format you ask for.</p>
     </td>
   </tr>
 </table>
